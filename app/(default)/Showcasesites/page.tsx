@@ -31,14 +31,13 @@ const themes = [
   },
   {
     name: "E-Commerce Store",
-    description: "Full-featured online store for retail and product-based businesses",
-    demo: "#",
+    description: "A conversion-focused storefront demo for retail and product-based businesses",
+    demo: "/store-demo",
     icon: Store,
     image: "🛍️",
-    features: ["Product Catalog", "Shopping Cart", "Secure Checkout", "Inventory Management"],
+    features: ["Product Gallery & Zoom", "Guest One-Page Checkout", "Payment Method Preview", "Sample Review Filters"],
     color: "from-pink-500 to-rose-600",
     industries: ["Retail", "Fashion", "Electronics", "Handmade Goods"],
-    comingSoon: true,
   },
   {
     name: "Professional Services",

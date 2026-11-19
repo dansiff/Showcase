@@ -19,8 +19,8 @@ export default function ClientsShowcase() {
     },
     {
       name: "E-Commerce Store",
-      description: "Full-featured online store with shopping cart and checkout",
-      href: "/Showcasesites",
+      description: "Interactive storefront demo with product galleries, guest checkout, and sample reviews",
+      href: "/store-demo",
       image: "🛍️",
       color: "from-pink-500 to-rose-600",
     },
@@ -36,10 +36,10 @@ export default function ClientsShowcase() {
             <span className="text-sm font-medium text-indigo-300">Our Work</span>
           </div>
           <h2 className="text-4xl font-bold tracking-tight text-white sm:text-5xl mb-4">
-            Showcase of Our Clients
+            Showcase of Our Work & Demos
           </h2>
           <p className="text-lg text-gray-400">
-            Explore live examples of websites we've built. Each project is tailored to our clients' unique needs.
+            Explore selected work and clearly labeled product demos. Each example highlights a different customer experience.
           </p>
         </div>
 
