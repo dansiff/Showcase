@@ -12,11 +12,11 @@ const themes = [
   {
     name: "Restaurant & Food Service",
     description: "Perfect for restaurants, cafes, food trucks, and catering services",
-    demo: "/taco",
+    demo: "/restaurant-demo",
     icon: Utensils,
     image: "🌮",
-    features: ["Online Menu", "Order System", "Gallery", "Contact Forms"],
-    color: "from-yellow-500 to-orange-600",
+    features: ["Customizable Menu", "Mobile Checkout", "Kitchen Order Tracking", "Owner Dashboard"],
+    color: "from-orange-500 to-rose-600",
     industries: ["Restaurants", "Cafes", "Food Trucks", "Catering"],
   },
   {

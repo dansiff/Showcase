@@ -4,6 +4,13 @@ import { ExternalLink, Sparkles } from "lucide-react";
 export default function ClientsShowcase() {
   const showcaseProjects = [
     {
+      name: "Restaurant Ordering System",
+      description: "Mobile-first ordering with menu customization, checkout simulation, live kitchen tracking, and an owner dashboard",
+      href: "/restaurant-demo",
+      image: "🍽️",
+      color: "from-orange-500 to-rose-600",
+    },
+    {
       name: "Taco Restaurant",
       description: "Modern restaurant website with online ordering and menu showcase",
       href: "/taco",
