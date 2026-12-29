@@ -596,6 +596,201 @@
 .productCard p { margin: 0; color: #716961; font-size: 10px; line-height: 1.65; }
 .shopNote { margin: 26px 0 0; color: #837a72; font-size: 9px; }
 
+.scheduler {
+  padding: 96px clamp(22px, 10.4vw, 160px);
+  display: grid;
+  grid-template-columns: .58fr 1.42fr;
+  gap: clamp(42px, 6vw, 88px);
+  align-items: start;
+  color: var(--ink);
+  background: #f5f0e9;
+}
+
+.schedulerIntro {
+  position: sticky;
+  top: 24px;
+}
+
+.schedulerIntro h2 {
+  margin: 20px 0 22px;
+  font-size: clamp(43px, 5vw, 64px);
+  line-height: 1.02;
+  letter-spacing: -.07em;
+}
+
+.schedulerIntro h2 em { color: var(--red-dark); font-family: Georgia, serif; font-weight: 400; }
+.schedulerIntro > p { max-width: 365px; color: #655d57; font-size: 13px; line-height: 1.75; }
+
+.availabilityLegend {
+  display: flex;
+  gap: 18px;
+  margin-top: 30px;
+  color: #766d66;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+}
+
+.availabilityLegend span { display: inline-flex; align-items: center; gap: 7px; }
+.availabilityLegend i { width: 8px; height: 8px; border-radius: 50%; }
+.availableDot { background: #bc2923; }
+.unavailableDot { background: #d1cbc4; }
+
+.bookingPanel {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: .82fr 1.18fr;
+  background: #fff;
+  border: 1px solid #ddd5cc;
+  box-shadow: 12px 12px 0 rgba(170,31,28,.09);
+}
+
+.calendarColumn {
+  min-width: 0;
+  padding: 24px 20px;
+  border-right: 1px solid #ded7cf;
+  background: #fbf9f6;
+}
+
+.calendarHeader {
+  display: grid;
+  grid-template-columns: 30px 1fr 30px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendarHeader h3 { margin: 0; text-align: center; font-size: 13px; font-weight: 800; }
+.calendarHeader button {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #d7cfc7;
+  color: #544d48;
+  background: #fff;
+  cursor: pointer;
+}
+
+.calendarHeader button:hover { border-color: var(--red); color: var(--red); }
+.calendarWeekdays, .calendarGrid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.calendarWeekdays { margin-bottom: 8px; }
+.calendarWeekdays span { text-align: center; color: #887f77; font-size: 8px; font-weight: 700; text-transform: uppercase; }
+.calendarGrid { gap: 4px; }
+.calendarGrid button {
+  aspect-ratio: 1;
+  min-width: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #b5ada6;
+  background: transparent;
+  font-size: 10px;
+  cursor: default;
+}
+
+.calendarGrid button.availableDay {
+  color: #241e1c;
+  background: #efe9e2;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.calendarGrid button.availableDay:hover, .calendarGrid button.selectedDay {
+  color: #fff;
+  background: var(--red);
+}
+
+.calendarGrid button.outsideMonth { opacity: .25; }
+
+.timePicker { margin-top: 24px; padding-top: 18px; border-top: 1px solid #ded7cf; }
+.timePickerLabel { display: flex; align-items: center; gap: 8px; color: #5e5651; font-size: 9px; font-weight: 700; }
+.timePickerLabel svg { color: var(--red); }
+.timeSlots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 7px; margin-top: 12px; }
+.timeSlots button {
+  padding: 9px 5px;
+  border: 1px solid #d8d0c8;
+  color: #544d48;
+  background: #fff;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.timeSlots button:hover, .timeSlots button.selectedTime { border-color: var(--red); color: #fff; background: var(--red); }
+
+.requestForm {
+  min-width: 0;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.formHeading {
+  display: grid;
+  gap: 5px;
+  margin-bottom: 3px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e1dad3;
+}
+
+.formHeading span { color: var(--red-dark); font-size: 8px; font-weight: 800; letter-spacing: .14em; }
+.formHeading strong { color: #554d48; font-size: 10px; }
+
+.requestForm label { display: grid; gap: 6px; color: #655d57; font-size: 9px; font-weight: 700; }
+.requestForm input, .requestForm select, .requestForm textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 10px 11px;
+  border: 1px solid #d9d1ca;
+  border-radius: 0;
+  color: #211d1b;
+  background: #fff;
+  font: inherit;
+  font-size: 10px;
+  outline: none;
+}
+
+.requestForm input:focus, .requestForm select:focus, .requestForm textarea:focus { border-color: var(--red); box-shadow: 0 0 0 2px rgba(239,51,45,.08); }
+.requestForm textarea { resize: vertical; }
+.formRow { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+.requestButton {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 13px 15px;
+  border: 0;
+  color: #fff;
+  background: var(--red);
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.requestButton:hover:not(:disabled) { background: #ff453e; }
+.requestButton:disabled { opacity: .42; cursor: not-allowed; }
+.formHelp { margin: 0; color: #918981; font-size: 8px; line-height: 1.5; }
+
+.confirmation {
+  grid-column: 1 / -1;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 55px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #ddd5cc;
+  box-shadow: 12px 12px 0 rgba(170,31,28,.09);
+}
+
+.confirmationIcon { width: 66px; height: 66px; display: grid; place-items: center; margin: 0 auto 18px; color: #fff; background: var(--red); }
+.confirmationKicker { color: var(--red-dark); font-size: 9px; font-weight: 800; letter-spacing: .15em; }
+.confirmation h2 { margin: 10px 0 16px; font-size: clamp(35px, 5vw, 52px); letter-spacing: -.06em; }
+.confirmation > p:not(.confirmationKicker) { color: #655d57; font-size: 12px; line-height: 1.7; }
+.confirmationSummary { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin: 26px 0; padding: 18px 0; border-top: 1px solid #ded7cf; border-bottom: 1px solid #ded7cf; }
+.confirmationSummary span { display: inline-flex; align-items: center; gap: 7px; color: #655d57; font-size: 9px; }
+.confirmationSummary svg { color: var(--red); }
+
 .booking {
   min-height: 465px;
   padding-top: 95px;
@@ -666,6 +861,8 @@
   .membership { gap: 48px; }
   .memberCard { max-width: 520px; }
   .booking { gap: 32px; }
+  .scheduler { grid-template-columns: 1fr; }
+  .schedulerIntro { position: static; }
 }
 
 @media (max-width: 560px) {
@@ -697,6 +894,12 @@
   .productGrid { grid-template-columns: 1fr; gap: 29px; }
   .productArt { height: 225px; }
   .memberCard { padding: 25px 21px; }
+  .scheduler { padding-top: 72px; padding-bottom: 72px; }
+  .bookingPanel { grid-template-columns: 1fr; }
+  .calendarColumn { border-right: 0; border-bottom: 1px solid #ded7cf; }
+  .requestForm { padding: 21px; }
+  .formRow { grid-template-columns: 1fr; }
+  .confirmation { padding: 35px 22px; }
   .bookingStamp { right: -5%; bottom: -55px; }
   .footer { flex-wrap: wrap; justify-content: center; text-align: center; }
   .footer p { display: none; }

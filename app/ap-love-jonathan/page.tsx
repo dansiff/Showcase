@@ -4,7 +4,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   BookOpen,
-  CalendarDays,
   Heart,
   HeartHandshake,
   LockKeyhole,
@@ -13,6 +12,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import styles from "./page.module.css";
+import BookingScheduler from "./BookingScheduler";
 
 export const metadata: Metadata = {
   title: "AP Love Jonathan | Lead with Love",
@@ -255,29 +255,11 @@ export default function APLoveJonathanPage() {
           <p className={styles.shopNote}>Product concepts shown for demonstration. Shop and checkout can be added when ready.</p>
         </section>
 
-        <section className={styles.booking} id="booking">
-          <div className={styles.bookingStamp}>BRING<br />THE GOOD<br />WORK HERE</div>
-          <div className={styles.bookingContent}>
-            <div className={styles.sectionLabel}><span>04</span> LET&apos;S MAKE AN IMPACT</div>
-            <h2>Make your next<br />event <em>mean more.</em></h2>
-            <p>
-              Keynotes, school assemblies, leadership workshops, and community
-              conversations designed to move people from inspiration to action.
-            </p>
-            <a className={styles.buttonPrimary} href="mailto:?subject=Speaking%20inquiry%20for%20AP%20Love%20Jonathan">
-              Ask about speaking <ArrowUpRight size={17} />
-            </a>
-          </div>
-          <div className={styles.bookingDetails}>
-            <div><CalendarDays size={19} /><span><strong>Schools & educators</strong><small>Build a culture where people belong.</small></span></div>
-            <div><HeartHandshake size={19} /><span><strong>Teams & organizations</strong><small>Bring purpose into how you lead.</small></span></div>
-            <div><BookOpen size={19} /><span><strong>Coaching & workshops</strong><small>Practical growth for people who serve.</small></span></div>
-          </div>
-        </section>
+        <BookingScheduler />
 
         <section className={styles.community} id="community">
           <div className={styles.communityMark}>✳</div>
-          <div className={styles.sectionLabel}><span>05</span> THE CALL TO ACTION</div>
+          <div className={styles.sectionLabel}><span>06</span> THE CALL TO ACTION</div>
           <h2>Be somebody&apos;s<br /><em>everyday hero.</em></h2>
           <p>One conversation. One act of service. One more person who knows they matter.</p>
           <a className={styles.communityLink} href="https://brilliant-speech.ai.studio/" target="_blank" rel="noreferrer">
