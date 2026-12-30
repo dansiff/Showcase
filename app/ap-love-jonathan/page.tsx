@@ -4,49 +4,78 @@ import {
   ArrowRight,
   ArrowUpRight,
   BookOpen,
-  Heart,
+  GraduationCap,
   HeartHandshake,
   LockKeyhole,
   Play,
   Radio,
   Sparkles,
+  Users,
 } from "lucide-react";
 import styles from "./page.module.css";
 import BookingScheduler from "./BookingScheduler";
 
 export const metadata: Metadata = {
-  title: "AP Love Jonathan | Lead with Love",
+  title: "AP Love | Jonathan G. Love",
   description:
-    "A community-centered home for AP Love Jonathan's talks, live events, books, and coaching.",
+    "Educational leadership, professional development, speaking, coaching, and resources from Jonathan G. Love.",
 };
 
-const talks = [
+const pillars = [
   {
     number: "01",
-    category: "Leadership · 18 min",
-    title: "The Power of Showing Up",
+    title: "Educational Leadership",
     description:
-      "Small acts of consistency can change the culture of a school, a team, and a neighborhood.",
-    label: "Watch the talk",
-    icon: Play,
+      "School culture and climate, instructional leadership, teacher development, restorative practices, and data-driven improvement.",
   },
   {
     number: "02",
-    category: "Community · 24 min",
-    title: "A Village Is Built on Purpose",
+    title: "Special Education & Advocacy",
     description:
-      "A practical conversation about turning good intentions into meaningful service.",
-    label: "Members get access",
-    icon: LockKeyhole,
+      "Inclusive education, MTSS, special education leadership, speech-language pathology, and educational equity.",
   },
   {
     number: "03",
-    category: "Live seminar · Coming up",
-    title: "Leading with Love",
+    title: "Entrepreneurship",
     description:
-      "Join Jonathan live for an honest conversation about the leaders our communities need.",
-    label: "Save your seat",
-    icon: Radio,
+      "Building and scaling businesses, educational staffing, multiple revenue streams, and business leadership.",
+  },
+  {
+    number: "04",
+    title: "Professional & Personal Growth",
+    description:
+      "Accountability, consistency, career advancement, goal setting, resilience, and leadership mindset.",
+  },
+];
+
+const roadmap = [
+  {
+    number: "01",
+    title: "Website & brand foundation",
+    status: "Now",
+    description:
+      "Establish the visual identity, professional photography, core story, newsletter, and central digital home.",
+  },
+  {
+    number: "02",
+    title: "Content & audience growth",
+    status: "Next",
+    description:
+      "Publish leadership articles, videos, speaking updates, and practical resources for educators and organizations.",
+  },
+  {
+    number: "03",
+    title: "Courses & consulting",
+    status: "Coming",
+    description:
+      "Launch digital products, workshops, webinars, leadership coaching, and organizational training packages.",
+  },
+  {
+    number: "04",
+    title: "Mobile platform & community",
+    status: "Later",
+    description:
+      "Explore daily leadership lessons, goal-setting tools, resource libraries, events, and a premium membership community.",
   },
 ];
 
@@ -54,18 +83,18 @@ export default function APLoveJonathanPage() {
   return (
     <div className={styles.site}>
       <header className={styles.header}>
-        <a className={styles.brand} href="#home" aria-label="AP Love Jonathan home">
+        <a className={styles.brand} href="#home" aria-label="AP Love home">
           <span className={styles.brandMark}>AP</span>
           <span className={styles.brandName}>
-            LOVE <span>JONATHAN</span>
+            LOVE <span>JONATHAN G.</span>
           </span>
         </a>
         <nav className={styles.nav} aria-label="Main navigation">
-          <a href="#story">The mission</a>
-          <a href="#talks">Talks & live</a>
-          <a href="#community">Community</a>
+          <a href="#about">About</a>
+          <a href="#pillars">Core pillars</a>
+          <a href="#roadmap">What&apos;s next</a>
           <a className={styles.navCta} href="#booking">
-            Book Jonathan <ArrowUpRight size={15} />
+            Request a booking <ArrowUpRight size={15} />
           </a>
         </nav>
       </header>
@@ -75,206 +104,203 @@ export default function APLoveJonathanPage() {
           <div className={styles.heroGrid} aria-hidden="true" />
           <div className={styles.heroCopy}>
             <p className={styles.eyebrow}>
-              <span className={styles.eyebrowDot} /> Educator. Speaker. Neighbor.
+              <span className={styles.eyebrowDot} /> Jonathan G. Love
             </p>
             <h1>
-              Lead with
+              Leadership
               <br />
-              <span>love.</span> Live with
+              <span>Beyond</span> the
               <br />
-              purpose.
+              Title.
             </h1>
             <p className={styles.heroText}>
-              Creating stronger schools and communities starts with showing up
-              for one another. Let&apos;s make service a way of life.
+              Educator. Executive leader. Entrepreneur. Speaker. Doctoral candidate.
+              Building a platform that inspires, equips, and empowers people to lead
+              with purpose and grow with intention.
             </p>
             <div className={styles.heroActions}>
-              <a className={styles.buttonPrimary} href="#talks">
-                Explore the talks <ArrowRight size={17} />
+              <a className={styles.buttonPrimary} href="#pillars">
+                Explore the vision <ArrowRight size={17} />
               </a>
-              <a
-                className={styles.buttonText}
-                href="https://brilliant-speech.ai.studio/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Try the speech app <ArrowUpRight size={16} />
+              <a className={styles.buttonText} href="#booking">
+                Speaking & consulting <ArrowUpRight size={16} />
               </a>
             </div>
             <div className={styles.heroNote}>
               <HeartHandshake size={18} />
-              <span>For the people. For the neighborhood. For what&apos;s next.</span>
+              <span>Consistency creates culture.</span>
             </div>
           </div>
 
-          <div className={styles.heroArt} aria-label="AP Love Jonathan community leadership">
+          <div className={styles.heroArt} aria-label="AP Love leadership brand">
             <div className={styles.artHalo} />
             <div className={styles.artRing}>
-              <span className={styles.ringTop}>SERVICE IS THE SUPERPOWER</span>
+              <span className={styles.ringTop}>LOVE&apos;S PERSPECTIVE</span>
               <div className={styles.apSeal}>
                 <span>AP</span>
                 <i>✳</i>
               </div>
-              <span className={styles.ringBottom}>LEAD · INSPIRE · LIFT</span>
+              <span className={styles.ringBottom}>LEAD · GROW · SERVE</span>
             </div>
             <div className={styles.artCard}>
-              <span className={styles.cardIcon}><Heart size={16} fill="currentColor" /></span>
+              <span className={styles.cardIcon}><GraduationCap size={16} /></span>
               <span>
-                <strong>Community first</strong>
-                <small>Every day. Every voice.</small>
+                <strong>Leadership with purpose</strong>
+                <small>For people and organizations</small>
               </span>
             </div>
-            <div className={styles.artCaption}>THE EVERYDAY<br />SUPERHERO</div>
+            <div className={styles.artCaption}>LOVE&apos;S PERSPECTIVE<br />LEADERSHIP BEYOND THE TITLE</div>
             <span className={styles.artStar} aria-hidden="true">✳</span>
           </div>
-          <a className={styles.scrollCue} href="#story" aria-label="Scroll to the mission">
+          <a className={styles.scrollCue} href="#about" aria-label="Scroll to the brand story">
             <ArrowDown size={16} />
           </a>
         </section>
 
-        <section className={styles.mission} id="story">
-          <div className={styles.sectionLabel}><span>01</span> THE WHY</div>
+        <section className={styles.mission} id="about">
+          <div className={styles.sectionLabel}><span>01</span> THE BRAND VISION</div>
           <div className={styles.missionContent}>
             <p className={styles.missionLead}>
-              The strongest communities aren&apos;t built by superheroes.
-              They&apos;re built when <em>we show up for each other.</em>
+              A trusted voice in educational leadership, professional development,
+              entrepreneurship, and <em>personal growth.</em>
             </p>
             <div className={styles.missionAside}>
               <p>
-                As an assistant principal, Jonathan sees the power of care,
-                connection, and high expectations every day. This is a place to
-                share those lessons—and invite more people into the work.
+                AP Love is a central part of Jonathan G. Love&apos;s growing ecosystem.
+                It brings together educational leadership and content while supporting
+                speaking, coaching, digital courses, and future resources.
               </p>
-              <a href="#community" className={styles.inlineLink}>
-                Meet the mission <ArrowRight size={16} />
+              <a href="#pillars" className={styles.inlineLink}>
+                Explore the core pillars <ArrowRight size={16} />
               </a>
             </div>
           </div>
           <div className={styles.values}>
-            <div><span>01</span><strong>Lead with empathy</strong><small>Listen first. See the whole person.</small></div>
-            <div><span>02</span><strong>Serve with intention</strong><small>Turn care into action that lasts.</small></div>
-            <div><span>03</span><strong>Grow together</strong><small>Make room for every voice to rise.</small></div>
+            <div><span>01</span><strong>Authentic</strong><small>Real perspective without a superficial message.</small></div>
+            <div><span>02</span><strong>Purposeful</strong><small>Practical leadership rooted in intention and accountability.</small></div>
+            <div><span>03</span><strong>Forward-looking</strong><small>A brand that can grow beyond any one job title.</small></div>
           </div>
         </section>
 
-        <section className={styles.talkSection} id="talks">
+        <section className={styles.talkSection} id="pillars">
           <div className={styles.sectionHeading}>
             <div>
-              <div className={styles.sectionLabel}><span>02</span> THE MESSAGE</div>
-              <h2>Ideas worth <em>showing up for.</em></h2>
+              <div className={styles.sectionLabel}><span>02</span> CORE PILLARS</div>
+              <h2>A platform built for<br /><em>lasting impact.</em></h2>
             </div>
-            <p>Watch a talk, join a live seminar, and bring the conversation into your community.</p>
+            <p>
+              The brand connects leadership, advocacy, entrepreneurship, and personal
+              growth for educators, professionals, organizations, and aspiring leaders.
+            </p>
           </div>
           <div className={styles.talkGrid}>
-            {talks.map((talk) => {
-              const Icon = talk.icon;
-              return (
-                <article className={styles.talkCard} key={talk.number}>
-                  <div className={styles.talkTop}>
-                    <span>{talk.number}</span>
-                    <Icon size={18} />
-                  </div>
-                  <p className={styles.talkCategory}>{talk.category}</p>
-                  <h3>{talk.title}</h3>
-                  <p className={styles.talkDescription}>{talk.description}</p>
-                  <a className={styles.talkLink} href="#membership">
-                    {talk.label} <ArrowUpRight size={15} />
-                  </a>
-                </article>
-              );
-            })}
+            {pillars.map((pillar) => (
+              <article className={styles.talkCard} key={pillar.number}>
+                <div className={styles.talkTop}>
+                  <span>{pillar.number}</span>
+                  <BookOpen size={18} />
+                </div>
+                <p className={styles.talkCategory}>LOVE&apos;S PERSPECTIVE</p>
+                <h3>{pillar.title}</h3>
+                <p className={styles.talkDescription}>{pillar.description}</p>
+              </article>
+            ))}
           </div>
           <div className={styles.liveBanner}>
             <div className={styles.livePulse}><Radio size={18} /></div>
             <div>
-              <span className={styles.liveKicker}>THE FRONT ROW</span>
-              <h3>Be there for the next conversation.</h3>
+              <span className={styles.liveKicker}>THE MISSION</span>
+              <h3>Inspire. Equip. Empower.</h3>
             </div>
-            <p>Member-only live seminars, replays, and a community that keeps the conversation going.</p>
-            <a className={styles.buttonLight} href="#membership">Explore access <ArrowRight size={16} /></a>
+            <p>
+              Achieve excellence through intentional leadership, accountability,
+              consistency, and continuous growth.
+            </p>
           </div>
         </section>
 
-        <section className={styles.membership} id="membership">
+        <section className={styles.membership} id="platform">
           <div className={styles.memberCopy}>
-            <div className={styles.sectionLabel}><span>03</span> COME CLOSER</div>
-            <h2>Keep growing.<br /><em>Keep giving.</em></h2>
+            <div className={styles.sectionLabel}><span>03</span> FUTURE PLATFORM</div>
+            <h2>Built to grow.<br /><em>Designed to serve.</em></h2>
             <p>
-              A home for the curious, the committed, and the community-minded.
-              Get the tools and conversations to bring your best to the people around you.
+              The mobile experience will be developed after audience demand is validated
+              through the website, content, newsletter, courses, and community.
             </p>
-            <a className={styles.buttonPrimary} href="#booking">
-              Discover the community <ArrowRight size={17} />
+            <a className={styles.buttonPrimary} href="#roadmap">
+              View the roadmap <ArrowRight size={17} />
             </a>
           </div>
           <div className={styles.memberCard}>
             <div className={styles.memberCardTop}>
               <Sparkles size={18} />
-              <span>THE GOOD WORK CLUB</span>
+              <span>PLATFORM CONCEPT</span>
             </div>
-            <h3>Make room<br />to become.</h3>
+            <h3>Leadership<br />for every day.</h3>
             <ul>
-              <li><Play size={15} /> New talks + full event replays</li>
-              <li><Radio size={15} /> Live member seminars with Jonathan</li>
-              <li><BookOpen size={15} /> Practical leadership resources</li>
-              <li><HeartHandshake size={15} /> A community committed to service</li>
+              <li><Play size={15} /> Daily leadership messages and mini-lessons</li>
+              <li><Users size={15} /> Goal setting, accountability, and discussions</li>
+              <li><BookOpen size={15} /> Templates, checklists, and PD courses</li>
+              <li><Radio size={15} /> Events, assessments, and premium membership</li>
             </ul>
-            <a href="#booking" className={styles.memberJoin}>Get on the list <ArrowRight size={16} /></a>
-            <span className={styles.memberPrice}>Membership concept · details coming soon</span>
+            <span className={styles.memberPrice}>Mobile application · planned for a later phase</span>
           </div>
         </section>
 
-        <section className={styles.shop} id="shop">
+        <section className={styles.shop} id="roadmap">
           <div className={styles.shopHeading}>
             <div>
-              <div className={styles.sectionLabel}><span>04</span> TAKE THE MESSAGE WITH YOU</div>
-              <h2>Good words.<br /><em>Good work.</em></h2>
+              <div className={styles.sectionLabel}><span>04</span> DEVELOPMENT ROADMAP</div>
+              <h2>Start with purpose.<br /><em>Scale with intention.</em></h2>
             </div>
-            <p>A concept shop for the books, tools, and everyday reminders that keep the mission moving.</p>
+            <p>
+              A phased approach gives the brand a strong foundation before expanding
+              into digital products, paid community, and a national platform.
+            </p>
           </div>
           <div className={styles.productGrid}>
-            <article className={styles.productCard}>
-              <div className={`${styles.productArt} ${styles.bookArt}`}><BookOpen size={47} /><span>LEAD<br />WITH<br />LOVE</span></div>
-              <span className={styles.productTag}>BOOKS · CONCEPT</span>
-              <h3>Lead with Love</h3>
-              <p>A practical field guide for showing up with purpose.</p>
-            </article>
-            <article className={styles.productCard}>
-              <div className={`${styles.productArt} ${styles.teeArt}`}><span>GOOD<br />WORK<br /><b>CLUB</b></span></div>
-              <span className={styles.productTag}>APPAREL · CONCEPT</span>
-              <h3>Good Work Club tee</h3>
-              <p>Wear the reminder. Share the spirit of service.</p>
-            </article>
-            <article className={styles.productCard}>
-              <div className={`${styles.productArt} ${styles.journalArt}`}><span>SHOW<br />UP.</span><Heart size={20} /></div>
-              <span className={styles.productTag}>TOOLS · CONCEPT</span>
-              <h3>The Everyday Hero journal</h3>
-              <p>Prompts to turn good intentions into daily action.</p>
-            </article>
+            {roadmap.map((phase) => (
+              <article className={styles.productCard} key={phase.number}>
+                <div className={styles.productArt}>
+                  <span>{phase.number}</span>
+                  <strong>{phase.status}</strong>
+                </div>
+                <span className={styles.productTag}>PHASE {phase.number}</span>
+                <h3>{phase.title}</h3>
+                <p>{phase.description}</p>
+              </article>
+            ))}
           </div>
-          <p className={styles.shopNote}>Product concepts shown for demonstration. Shop and checkout can be added when ready.</p>
+          <p className={styles.shopNote}>
+            Planned revenue opportunities include speaking, coaching, consulting,
+            workshops, courses, resources, memberships, webinars, and organizational training.
+          </p>
         </section>
 
         <BookingScheduler />
 
         <section className={styles.community} id="community">
           <div className={styles.communityMark}>✳</div>
-          <div className={styles.sectionLabel}><span>06</span> THE CALL TO ACTION</div>
-          <h2>Be somebody&apos;s<br /><em>everyday hero.</em></h2>
-          <p>One conversation. One act of service. One more person who knows they matter.</p>
-          <a className={styles.communityLink} href="https://brilliant-speech.ai.studio/" target="_blank" rel="noreferrer">
-            Find your voice with the speech app <ArrowUpRight size={16} />
+          <div className={styles.sectionLabel}><span>06</span> THE ECOSYSTEM</div>
+          <h2>One vision.<br /><em>Many avenues for impact.</em></h2>
+          <p>
+            Love&apos;s Perspective is the personal brand. AP Love leads the educational
+            content. Love Leadership supports speaking and coaching. The Love Institute
+            delivers staffing, therapy, and educational solutions.
+          </p>
+          <a className={styles.communityLink} href="#booking">
+            Start a conversation <ArrowUpRight size={16} />
           </a>
         </section>
       </div>
 
       <footer className={styles.footer}>
-        <a className={styles.brand} href="#home" aria-label="AP Love Jonathan home">
+        <a className={styles.brand} href="#home" aria-label="AP Love home">
           <span className={styles.brandMark}>AP</span>
-          <span className={styles.brandName}>LOVE <span>JONATHAN</span></span>
+          <span className={styles.brandName}>LOVE <span>JONATHAN G.</span></span>
         </a>
-        <p>Lead with love. Serve with purpose.</p>
-        <span>© {new Date().getFullYear()} AP Love Jonathan · Website concept</span>
+        <p>Leadership Beyond the Title.</p>
+        <span>© {new Date().getFullYear()} AP Love · Jonathan G. Love</span>
       </footer>
     </div>
   );
